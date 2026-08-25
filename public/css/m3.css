@@ -1,0 +1,366 @@
+/* ============================================================
+   Command Audit — Material 3 Design Tokens
+   Dark-first, dense. Satu sumber kebenaran untuk warna/spacing.
+   Referensi: https://material-web.dev/theming/color
+   ============================================================ */
+
+/* ---------- 1. TEMA DARK (default) ---------- */
+:root,
+:root[data-theme="dark"] {
+    /* Surface */
+    --md-sys-color-surface: #131318;
+    --md-sys-color-on-surface: #E4E1E9;
+    --md-sys-color-surface-container-lowest: #0E0E13;
+    --md-sys-color-surface-container-low: #1B1B21;
+    --md-sys-color-surface-container: #1E1E24;
+    --md-sys-color-surface-container-high: #292930;
+    --md-sys-color-surface-container-highest: #34343B;
+    --md-sys-color-on-surface-variant: #C7C5D0;
+    --md-sys-color-outline: #91909A;
+    --md-sys-color-outline-variant: #46464F;
+    --md-sys-color-inverse-surface: #E4E1E9;
+    --md-sys-color-inverse-on-surface: #303036;
+    --md-sys-color-shadow: #000000;
+    --md-sys-color-scrim: #000000;
+
+    /* Primary — indigo */
+    --md-sys-color-primary: #B7C4FF;
+    --md-sys-color-on-primary: #1D2D61;
+    --md-sys-color-primary-container: #344479;
+    --md-sys-color-on-primary-container: #DCE1FF;
+
+    /* Secondary */
+    --md-sys-color-secondary: #C3C5DD;
+    --md-sys-color-on-secondary: #2C2F42;
+    --md-sys-color-secondary-container: #424659;
+    --md-sys-color-on-secondary-container: #DFE0F9;
+
+    /* Tertiary — hijau (sukses) */
+    --md-sys-color-tertiary: #7EE0B0;
+    --md-sys-color-on-tertiary: #003824;
+    --md-sys-color-tertiary-container: #005236;
+    --md-sys-color-on-tertiary-container: #9AFDCB;
+
+    /* Error */
+    --md-sys-color-error: #FFB4AB;
+    --md-sys-color-on-error: #690005;
+    --md-sys-color-error-container: #93000A;
+    --md-sys-color-on-error-container: #FFDAD6;
+
+    /* Warna semantik audit — kosakata visual produk */
+    --audit-safe: #91909A;
+    --audit-safe-bg: rgba(145, 144, 154, 0.14);
+    --audit-moderate: #F2C55C;
+    --audit-moderate-bg: rgba(242, 197, 92, 0.16);
+    --audit-danger: #FFB4AB;
+    --audit-danger-bg: rgba(255, 180, 171, 0.14);
+    --audit-done: #7EE0B0;
+    --audit-done-bg: rgba(126, 224, 176, 0.14);
+    --audit-failed: #FF897D;
+    --audit-failed-bg: rgba(255, 137, 125, 0.14);
+    --audit-running: #B7C4FF;
+    --audit-running-bg: rgba(183, 196, 255, 0.16);
+
+    /* Event type (halaman live) */
+    --audit-user: #B7C4FF;
+    --audit-agent: #C3C5DD;
+    --audit-cmd: #7EE0B0;
+    --audit-tool: #91909A;
+
+    color-scheme: dark;
+}
+
+/* ---------- 2. TEMA LIGHT ---------- */
+:root[data-theme="light"] {
+    --md-sys-color-surface: #FBFAFF;
+    --md-sys-color-on-surface: #1B1B21;
+    --md-sys-color-surface-container-lowest: #FFFFFF;
+    --md-sys-color-surface-container-low: #F5F3FB;
+    --md-sys-color-surface-container: #F1F0F7;
+    --md-sys-color-surface-container-high: #EBE9F1;
+    --md-sys-color-surface-container-highest: #E5E3EC;
+    --md-sys-color-on-surface-variant: #46464F;
+    --md-sys-color-outline: #767680;
+    --md-sys-color-outline-variant: #C7C5D0;
+    --md-sys-color-inverse-surface: #303036;
+    --md-sys-color-inverse-on-surface: #F2F0F7;
+
+    --md-sys-color-primary: #4A5BAB;
+    --md-sys-color-on-primary: #FFFFFF;
+    --md-sys-color-primary-container: #DCE1FF;
+    --md-sys-color-on-primary-container: #001551;
+
+    --md-sys-color-secondary: #5A5D72;
+    --md-sys-color-on-secondary: #FFFFFF;
+    --md-sys-color-secondary-container: #DFE0F9;
+    --md-sys-color-on-secondary-container: #171B2C;
+
+    --md-sys-color-tertiary: #006C4E;
+    --md-sys-color-on-tertiary: #FFFFFF;
+    --md-sys-color-tertiary-container: #9AFDCB;
+    --md-sys-color-on-tertiary-container: #002114;
+
+    --md-sys-color-error: #BA1A1A;
+    --md-sys-color-on-error: #FFFFFF;
+    --md-sys-color-error-container: #FFDAD6;
+    --md-sys-color-on-error-container: #410002;
+
+    --audit-safe: #767680;
+    --audit-safe-bg: rgba(118, 118, 128, 0.10);
+    --audit-moderate: #7A5900;
+    --audit-moderate-bg: rgba(122, 89, 0, 0.10);
+    --audit-danger: #BA1A1A;
+    --audit-danger-bg: rgba(186, 26, 26, 0.08);
+    --audit-done: #006C4E;
+    --audit-done-bg: rgba(0, 108, 78, 0.09);
+    --audit-failed: #BA1A1A;
+    --audit-failed-bg: rgba(186, 26, 26, 0.08);
+    --audit-running: #4A5BAB;
+    --audit-running-bg: rgba(74, 91, 171, 0.10);
+
+    --audit-user: #4A5BAB;
+    --audit-agent: #5A5D72;
+    --audit-cmd: #006C4E;
+    --audit-tool: #767680;
+
+    color-scheme: light;
+}
+
+/* ---------- 3. DENSITY — kompres komponen M3 ---------- */
+:root {
+    /* Font */
+    --md-ref-typeface-brand: 'Roboto Flex', system-ui, sans-serif;
+    --md-ref-typeface-plain: 'Roboto Flex', system-ui, sans-serif;
+    --audit-font-mono: 'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+
+    /* Button — default 40px terlalu tinggi utk alat dense */
+    --md-filled-button-container-height: 34px;
+    --md-filled-button-container-shape: 8px;
+    --md-filled-button-label-text-size: 13px;
+    --md-outlined-button-container-height: 34px;
+    --md-outlined-button-container-shape: 8px;
+    --md-outlined-button-label-text-size: 13px;
+    --md-text-button-container-height: 34px;
+    --md-text-button-label-text-size: 13px;
+
+    /* Text field */
+    --md-outlined-text-field-container-shape: 8px;
+    --md-outlined-text-field-top-space: 8px;
+    --md-outlined-text-field-bottom-space: 8px;
+    --md-outlined-text-field-label-text-size: 13px;
+    --md-outlined-text-field-input-text-size: 13px;
+    --md-outlined-text-field-supporting-text-size: 11px;
+
+    /* Chip — radius 8 (bukan pill 20) agar terasa "tool", bukan konsumer */
+    --md-filter-chip-container-height: 30px;
+    --md-filter-chip-container-shape: 8px;
+    --md-filter-chip-label-text-size: 12px;
+    --md-assist-chip-container-height: 30px;
+    --md-assist-chip-container-shape: 8px;
+    --md-assist-chip-label-text-size: 12px;
+
+    /* Select */
+    --md-outlined-select-text-field-container-shape: 8px;
+    --md-outlined-select-text-field-top-space: 8px;
+    --md-outlined-select-text-field-bottom-space: 8px;
+    --md-outlined-select-text-field-input-text-size: 13px;
+    --md-outlined-select-text-field-label-text-size: 13px;
+
+    /* List */
+    --md-list-item-one-line-container-height: 44px;
+    --md-list-item-two-line-container-height: 60px;
+    --md-list-item-label-text-size: 13px;
+    --md-list-item-supporting-text-size: 11px;
+    --md-list-container-color: transparent;
+
+    /* Tabs */
+    --md-primary-tab-container-height: 40px;
+    --md-primary-tab-label-text-size: 12px;
+    --md-primary-tab-container-color: transparent;
+
+    /* Icon button */
+    --md-icon-button-state-layer-height: 34px;
+    --md-icon-button-state-layer-width: 34px;
+    --md-icon-button-icon-size: 19px;
+
+    /* Switch */
+    --md-switch-track-height: 20px;
+    --md-switch-track-width: 36px;
+    --md-switch-handle-height: 14px;
+    --md-switch-handle-width: 14px;
+    --md-switch-selected-handle-height: 16px;
+    --md-switch-selected-handle-width: 16px;
+
+    /* Dialog & progress */
+    --md-dialog-container-shape: 12px;
+    --md-linear-progress-track-height: 3px;
+    --md-linear-progress-active-indicator-height: 3px;
+
+    /* Icon */
+    --md-icon-size: 19px;
+}
+
+/* ---------- 4. BASE ---------- */
+* { box-sizing: border-box; }
+
+html { background: var(--md-sys-color-surface); }
+
+body {
+    margin: 0;
+    background: var(--md-sys-color-surface);
+    color: var(--md-sys-color-on-surface);
+    font-family: var(--md-ref-typeface-plain);
+    font-size: 13px;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* Cegah FOUC: komponen M3 belum ter-hydrate → sembunyikan, jangan tampil mentah */
+md-filled-button:not(:defined),
+md-outlined-button:not(:defined),
+md-text-button:not(:defined),
+md-icon-button:not(:defined),
+md-outlined-text-field:not(:defined),
+md-filter-chip:not(:defined),
+md-assist-chip:not(:defined),
+md-chip-set:not(:defined),
+md-outlined-select:not(:defined),
+md-select-option:not(:defined),
+md-list:not(:defined),
+md-list-item:not(:defined),
+md-tabs:not(:defined),
+md-primary-tab:not(:defined),
+md-switch:not(:defined),
+md-linear-progress:not(:defined),
+md-dialog:not(:defined),
+md-divider:not(:defined) {
+    visibility: hidden;
+}
+md-icon:not(:defined) { visibility: hidden; }
+
+/* Material Symbols */
+.material-symbols-outlined,
+md-icon {
+    font-family: 'Material Symbols Outlined';
+    font-weight: normal;
+    font-style: normal;
+    line-height: 1;
+    letter-spacing: normal;
+    text-transform: none;
+    display: inline-block;
+    white-space: nowrap;
+    word-wrap: normal;
+    direction: ltr;
+    -webkit-font-feature-settings: 'liga';
+    -webkit-font-smoothing: antialiased;
+    font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 20;
+}
+
+/* ---------- 5. UTILITAS AUDIT ---------- */
+
+/* Permukaan kartu */
+.m3-surface {
+    background: var(--md-sys-color-surface-container);
+    border: 1px solid var(--md-sys-color-outline-variant);
+    border-radius: 12px;
+}
+.m3-surface-low {
+    background: var(--md-sys-color-surface-container-low);
+    border: 1px solid var(--md-sys-color-outline-variant);
+    border-radius: 12px;
+}
+
+/* Badge semantik — dipakai lintas halaman utk risk/status */
+.audit-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 3px;
+    padding: 1px 7px;
+    border-radius: 6px;
+    font-size: 11px;
+    font-weight: 500;
+    line-height: 18px;
+    white-space: nowrap;
+    border: 1px solid transparent;
+}
+.audit-badge[data-v="safe"]      { color: var(--audit-safe);     background: var(--audit-safe-bg);     border-color: var(--audit-safe-bg); }
+.audit-badge[data-v="moderate"]  { color: var(--audit-moderate); background: var(--audit-moderate-bg); border-color: var(--audit-moderate-bg); }
+.audit-badge[data-v="dangerous"] { color: var(--audit-danger);   background: var(--audit-danger-bg);   border-color: var(--audit-danger); }
+.audit-badge[data-v="done"]      { color: var(--audit-done);     background: var(--audit-done-bg); }
+.audit-badge[data-v="failed"],
+.audit-badge[data-v="timeout"]   { color: var(--audit-failed);   background: var(--audit-failed-bg); }
+.audit-badge[data-v="running"]   { color: var(--audit-running);  background: var(--audit-running-bg); }
+
+/* Command monospace — identitas produk */
+.audit-mono {
+    font-family: var(--audit-font-mono);
+    font-size: 12px;
+    line-height: 1.6;
+    white-space: pre-wrap;
+    word-break: break-word;
+    margin: 0;
+}
+.audit-code-block {
+    font-family: var(--audit-font-mono);
+    font-size: 12px;
+    line-height: 1.6;
+    background: var(--md-sys-color-surface-container-lowest);
+    border: 1px solid var(--md-sys-color-outline-variant);
+    border-radius: 8px;
+    padding: 9px 11px;
+    overflow-x: auto;
+    white-space: pre-wrap;
+    word-break: break-word;
+    margin: 0;
+}
+
+/* Label kecil */
+.m3-label {
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.4px;
+    text-transform: uppercase;
+    color: var(--md-sys-color-on-surface-variant);
+}
+
+/* Titik status berdenyut */
+.audit-dot {
+    display: inline-block;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--audit-done);
+    flex: none;
+}
+.audit-dot[data-state="live"]  { animation: audit-pulse 2s ease-in-out infinite; }
+.audit-dot[data-state="idle"]  { background: var(--audit-safe); }
+.audit-dot[data-state="error"] { background: var(--audit-failed); }
+
+@keyframes audit-pulse {
+    0%, 100% { opacity: 1;   box-shadow: 0 0 0 0 var(--audit-done-bg); }
+    50%      { opacity: 0.55; box-shadow: 0 0 0 4px transparent; }
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track { background: var(--md-sys-color-surface); }
+::-webkit-scrollbar-thumb {
+    background: var(--md-sys-color-surface-container-highest);
+    border-radius: 5px;
+    border: 2px solid var(--md-sys-color-surface);
+}
+::-webkit-scrollbar-thumb:hover { background: var(--md-sys-color-outline); }
+
+/* Link */
+a { color: inherit; text-decoration: none; }
+a.m3-link { color: var(--md-sys-color-primary); }
+a.m3-link:hover { text-decoration: underline; }
+
+/* Hormati preferensi aksesibilitas */
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
